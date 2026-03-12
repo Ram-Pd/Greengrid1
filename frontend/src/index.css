@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-white antialiased;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass-gradient backdrop-blur-md border border-white/10 rounded-2xl shadow-xl;
+  }
+  
+  .neon-text-primary {
+    text-shadow: 0 0 10px rgba(0, 230, 118, 0.7);
+  }
+  
+  .neon-text-secondary {
+    text-shadow: 0 0 10px rgba(0, 176, 255, 0.7);
+  }
+}
+
+/* Custom Webkit Scrollbar for dashboard */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F1A;
+}
+::-webkit-scrollbar-thumb {
+  background: #161B28;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00B0FF;
+}

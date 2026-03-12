@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+motor
+PyJWT
+passlib[bcrypt]
+scikit-learn
+opencv-python-headless
+numpy
+python-multipart
